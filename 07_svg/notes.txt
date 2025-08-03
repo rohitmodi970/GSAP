@@ -1,0 +1,12 @@
+https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial/Paths
+svg-scalable vector graphics
+<path d="M 10 80 Q 95 10 180 80" stroke="black" fill="transparent"/> --paths of svg
+M->move to piont x-asix sa 10 and y-asix sa 80
+Q->quadratic curve 
+                1st point
+                    x-aix ma 95
+                    y-asix ma 10
+                2nd point
+                    x-aix ma 180
+                    y-asix ma 80
+stroke means color of line 

@@ -1,0 +1,13 @@
+gsap.to("#box",{
+    x:1000 ,//to move in x-axis
+    duration: 2,//animate in 2 sec
+    delay:2 
+})
+it means it will move from initial to final position
+
+gsap.to("#box",{
+    x:1000 ,//to move in x-axis
+    duration: 2,//animate in 2 sec
+    delay:2 
+})
+it means it will move from final to initial position
